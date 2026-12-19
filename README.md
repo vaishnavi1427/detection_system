@@ -584,15 +584,20 @@ An honest account of the current scope:
 7. [MediaPipe Face Mesh documentation](https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker), Google.
 8. [Flask documentation](https://flask.palletsprojects.com/) · [OpenCV documentation](https://docs.opencv.org/) · [SciPy documentation](https://docs.scipy.org/)
 
-## 19. Author
+19. Project Team
 
-**Gowni Venkat Charan**
-B.Tech, Computer Science & Engineering, Madanapalle Institute of Technology and Science (MITS)
+This project was collaboratively developed as part of our B.Tech academic project at Madanapalle Institute of Technology and Science (MITS).
 
-[![GitHub](https://img.shields.io/badge/GitHub-Chintucharan-181717?style=flat&logo=github)](https://github.com/Chintucharan)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/gowni-venkat-charan-1b06562a8/)
+Team Members:
 
----
+1. Gowni Venkat Charan
+B.Tech, Computer Science & Engineering
+Madanapalle Institute of Technology and Science (MITS)
+GitHub | LinkedIn
+
+2. M. Vaishnavi Krishna
+B.Tech, Computer Science & Engineering
+Madanapalle Institute of Technology and Science (MITS)
 
 <div align="center">
 
