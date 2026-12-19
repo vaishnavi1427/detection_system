@@ -593,7 +593,7 @@ Team Members:
 1. Gowni Venkat Charan
 B.Tech, Computer Science & Engineering
 Madanapalle Institute of Technology and Science (MITS)
-GitHub | LinkedIn
+
 
 2. M. Vaishnavi Krishna
 B.Tech, Computer Science & Engineering
